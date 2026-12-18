@@ -1,0 +1,10 @@
+===== PORTFOLIO SUMMARY =====
+
+Stock    Price    Quantity    Investment
+AAPL     $180     2           $360
+TSLA     $250     1           $250
+GOOGL    $140     2           $280
+MSFT     $420     4           $1680
+AMZN     $190     2           $380
+
+Total Investment: $2950
